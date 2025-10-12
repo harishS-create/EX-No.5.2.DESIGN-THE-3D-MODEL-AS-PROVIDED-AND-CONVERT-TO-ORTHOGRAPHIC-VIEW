@@ -36,6 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+![MINE5 2EDM_page-0001](https://github.com/user-attachments/assets/51448410-f97c-4fc5-a0f8-12df06eef770)
 
 
 ## RESULT:
