@@ -127,6 +127,7 @@ Save the drawing (Ctrl + S) and export it via Export > Export PDF / Export Sheet
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="1145" height="790" alt="5 2" src="https://github.com/user-attachments/assets/af11b7e6-0633-42de-9cb0-9a6725ae814a" />
 
 
 
